@@ -1,0 +1,5 @@
+# explicit exceptions: map "NOM": {gen: "...", dat: "..."}
+"Шевченко":
+  gen: "Шевченка"
+"Коваль":
+  gen: "Коваля"

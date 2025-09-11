@@ -1,0 +1,5 @@
+xlwings
+PyYAML
+regex
+
+# Optional: pymorphy3 (better Ukrainian coverage)

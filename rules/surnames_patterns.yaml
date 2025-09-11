@@ -1,0 +1,17 @@
+# Pattern families and notes
+adjectival:
+  endings:
+    - ий
+    - ій
+    - ський
+    - цький
+    - зький
+noun_masc_cons:
+  endings:
+    - consonant
+indeclinable:
+  endings:
+    - енко
+    - о
+    - ох
+

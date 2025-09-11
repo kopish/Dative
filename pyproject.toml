@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ukname_declensor"
+version = "0.1.0"
+description = "Simple Ukrainian full-name (ПІБ) declension with Excel UDF integration"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+"xlwings>=0.29.0",
+"PyYAML>=6.0",
+"regex>=2022.10.31"
+]
+[project.optional-dependencies]
+morph = ["pymorphy3>=0.8.0"]
+[project.scripts]
+ukname-decline = "ukname_declensor.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
